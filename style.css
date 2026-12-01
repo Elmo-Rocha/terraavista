@@ -1,0 +1,657 @@
+/* =========================================================
+   Terra à Vista | Landing page de turismo
+   ========================================================= */
+
+/* ---------- Variáveis ---------- */
+:root {
+  --cor-oceano: #0b3c49;
+  --cor-oceano-escuro: #072a33;
+  --cor-areia: #f7f1e6;
+  --cor-sol: #f4a259;
+  --cor-coral: #e76f51;
+  --cor-texto: #1f2a2e;
+  --cor-texto-suave: #5b6b70;
+  --cor-branco: #ffffff;
+
+  --fonte-titulo: "Fraunces", Georgia, serif;
+  --fonte-texto: "Inter", system-ui, -apple-system, sans-serif;
+
+  --raio: 18px;
+  --sombra: 0 10px 30px rgba(11, 60, 73, 0.12);
+  --transicao: 0.3s ease;
+}
+
+/* ---------- Reset básico ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px; /* compensa o cabeçalho fixo */
+}
+
+body {
+  font-family: var(--fonte-texto);
+  color: var(--cor-texto);
+  background: var(--cor-areia);
+  line-height: 1.6;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+h1, h2, h3 {
+  font-family: var(--fonte-titulo);
+  line-height: 1.15;
+  color: var(--cor-oceano);
+}
+
+/* ---------- Utilitários ---------- */
+.container {
+  width: min(1140px, 100% - 2.5rem);
+  margin-inline: auto;
+}
+
+.sobretitulo {
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--cor-coral);
+  margin-bottom: 0.75rem;
+}
+
+.botao {
+  display: inline-block;
+  padding: 0.9rem 1.8rem;
+  border: 2px solid var(--cor-coral);
+  border-radius: 999px;
+  background: var(--cor-coral);
+  color: var(--cor-branco);
+  font: 600 1rem var(--fonte-texto);
+  cursor: pointer;
+  transition: transform var(--transicao), background var(--transicao), box-shadow var(--transicao);
+}
+
+.botao:hover {
+  background: #d65a3c;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(231, 111, 81, 0.35);
+}
+
+.botao--contorno {
+  background: transparent;
+  border-color: var(--cor-branco);
+}
+
+.botao--contorno:hover {
+  background: var(--cor-branco);
+  color: var(--cor-oceano);
+}
+
+.botao--pequeno {
+  padding: 0.55rem 1.2rem;
+  font-size: 0.9rem;
+}
+
+/* ---------- Cabeçalho ---------- */
+.cabecalho {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(7, 42, 51, 0.92);
+  backdrop-filter: blur(8px);
+}
+
+.cabecalho__conteudo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 72px;
+}
+
+.logo {
+  font-family: var(--fonte-titulo);
+  font-size: 1.45rem;
+  font-weight: 800;
+  color: var(--cor-branco);
+}
+
+.logo__icone {
+  color: var(--cor-sol);
+}
+
+.menu ul {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.menu a:not(.botao) {
+  position: relative;
+  color: rgba(255, 255, 255, 0.85);
+  font-weight: 500;
+  transition: color var(--transicao);
+}
+
+/* sublinhado animado */
+.menu a:not(.botao)::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0;
+  height: 2px;
+  background: var(--cor-sol);
+  transition: width var(--transicao);
+}
+
+.menu a:not(.botao):hover {
+  color: var(--cor-branco);
+}
+
+.menu a:not(.botao):hover::after {
+  width: 100%;
+}
+
+/* ---------- Hero ---------- */
+.hero {
+  min-height: 92vh;
+  display: flex;
+  align-items: center;
+  padding: 6rem 0 4rem;
+  color: var(--cor-branco);
+  background:
+    linear-gradient(100deg, rgba(7, 42, 51, 0.9) 0%, rgba(7, 42, 51, 0.55) 55%, rgba(7, 42, 51, 0.2) 100%),
+    url("https://commons.wikimedia.org/wiki/Special:FilePath/Sweet_Bread_Mountain.jpg?width=1920") center / cover no-repeat,
+    var(--cor-oceano);
+}
+
+.hero__conteudo {
+  max-width: 1140px;
+}
+
+.hero .sobretitulo {
+  color: var(--cor-sol);
+}
+
+.hero h1 {
+  max-width: 14ch;
+  font-size: clamp(2.6rem, 6vw, 4.6rem);
+  font-weight: 800;
+  color: var(--cor-branco);
+}
+
+.hero h1 em {
+  color: var(--cor-sol);
+}
+
+.hero__texto {
+  max-width: 52ch;
+  margin: 1.5rem 0 2.25rem;
+  font-size: 1.15rem;
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.hero__acoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.numeros {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2.5rem;
+  margin-top: 4rem;
+  padding-top: 2rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 0.95rem;
+}
+
+.numeros strong {
+  display: block;
+  font-family: var(--fonte-titulo);
+  font-size: 2.2rem;
+  color: var(--cor-branco);
+}
+
+/* ---------- Seções ---------- */
+.secao {
+  padding: 6rem 0;
+}
+
+.secao--clara {
+  background: var(--cor-branco);
+}
+
+.secao__cabecalho {
+  max-width: 640px;
+  margin: 0 auto 3.5rem;
+  text-align: center;
+}
+
+.secao__cabecalho h2 {
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  margin-bottom: 0.75rem;
+}
+
+.secao__cabecalho p:not(.sobretitulo) {
+  color: var(--cor-texto-suave);
+}
+
+/* ---------- Cartões de destino ---------- */
+.grade-destinos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.cartao {
+  display: flex;
+  flex-direction: column;
+  background: var(--cor-branco);
+  border-radius: var(--raio);
+  overflow: hidden;
+  box-shadow: var(--sombra);
+  transition: transform var(--transicao), box-shadow var(--transicao);
+}
+
+.cartao:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(11, 60, 73, 0.2);
+}
+
+.cartao__imagem {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: linear-gradient(135deg, var(--cor-oceano), var(--cor-sol));
+}
+
+.cartao__imagem img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.cartao:hover .cartao__imagem img {
+  transform: scale(1.08);
+}
+
+.etiqueta {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  padding: 0.3rem 0.85rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.92);
+  color: var(--cor-oceano);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.cartao__corpo {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 1.5rem;
+}
+
+.cartao__corpo h3 {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.cartao__corpo p {
+  color: var(--cor-texto-suave);
+}
+
+.cartao__info {
+  margin-top: auto;
+  padding-top: 1rem;
+  border-top: 1px dashed #dde3e4;
+  font-size: 0.9rem;
+}
+
+.cartao__info span {
+  font-weight: 600;
+  color: var(--cor-oceano);
+}
+
+/* ---------- Destaque ---------- */
+.secao--destaque {
+  background: var(--cor-oceano);
+}
+
+.destaque {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  align-items: center;
+  gap: 4rem;
+}
+
+.destaque__imagem {
+  position: relative;
+}
+
+.destaque__imagem img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: var(--raio);
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.35);
+}
+
+/* moldura decorativa atrás da foto */
+.destaque__imagem::before {
+  content: "";
+  position: absolute;
+  inset: 1.5rem -1.5rem -1.5rem 1.5rem;
+  border: 2px solid var(--cor-sol);
+  border-radius: var(--raio);
+  z-index: -1;
+}
+
+.destaque__imagem {
+  isolation: isolate;
+}
+
+.destaque__imagem figcaption {
+  margin-top: 2.25rem;
+  font-size: 0.85rem;
+  font-style: italic;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.destaque__texto h2 {
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  color: var(--cor-branco);
+  margin-bottom: 1.25rem;
+}
+
+.destaque__texto > p:not(.sobretitulo) {
+  color: rgba(255, 255, 255, 0.82);
+  margin-bottom: 1.5rem;
+}
+
+.destaque__texto strong {
+  color: var(--cor-sol);
+}
+
+.lista-check {
+  margin-bottom: 2rem;
+}
+
+.lista-check li {
+  position: relative;
+  padding-left: 2rem;
+  margin-bottom: 0.75rem;
+  color: var(--cor-branco);
+}
+
+.lista-check li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 1.4rem;
+  height: 1.4rem;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--cor-sol);
+  color: var(--cor-oceano);
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+/* ---------- Experiências ---------- */
+.grade-experiencias {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1.5rem;
+}
+
+.experiencia {
+  padding: 2rem;
+  border-radius: var(--raio);
+  background: var(--cor-branco);
+  border: 1px solid #ece4d4;
+  transition: border-color var(--transicao), transform var(--transicao);
+}
+
+.experiencia:hover {
+  border-color: var(--cor-sol);
+  transform: translateY(-4px);
+}
+
+.experiencia__icone {
+  display: inline-grid;
+  place-items: center;
+  width: 3.5rem;
+  height: 3.5rem;
+  margin-bottom: 1.25rem;
+  border-radius: 14px;
+  background: var(--cor-areia);
+  font-size: 1.7rem;
+}
+
+.experiencia h3 {
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+}
+
+.experiencia p {
+  color: var(--cor-texto-suave);
+}
+
+/* ---------- Dicas (lista numerada com contador CSS) ---------- */
+.dicas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 2.5rem;
+  counter-reset: dica;
+}
+
+.dicas li {
+  counter-increment: dica;
+}
+
+.dicas li::before {
+  content: "0" counter(dica);
+  display: block;
+  font-family: var(--fonte-titulo);
+  font-size: 3rem;
+  font-weight: 800;
+  color: var(--cor-sol);
+  line-height: 1;
+  margin-bottom: 0.75rem;
+}
+
+.dicas h3 {
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+}
+
+.dicas p {
+  color: var(--cor-texto-suave);
+}
+
+/* ---------- Contato ---------- */
+.contato {
+  background: linear-gradient(135deg, var(--cor-coral), var(--cor-sol));
+}
+
+.contato__conteudo {
+  display: grid;
+  grid-template-columns: 1fr 1.3fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+.contato .sobretitulo {
+  color: var(--cor-oceano);
+}
+
+.contato__texto h2 {
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  color: var(--cor-branco);
+  margin-bottom: 1rem;
+}
+
+.contato__texto p:not(.sobretitulo) {
+  color: rgba(255, 255, 255, 0.92);
+  font-size: 1.1rem;
+}
+
+.formulario {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.25rem;
+  padding: 2.25rem;
+  border-radius: var(--raio);
+  background: var(--cor-branco);
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.campo--inteiro {
+  grid-column: 1 / -1;
+}
+
+.campo label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--cor-oceano);
+}
+
+.campo input,
+.campo select,
+.campo textarea {
+  padding: 0.8rem 1rem;
+  border: 1.5px solid #dde3e4;
+  border-radius: 10px;
+  font: inherit;
+  color: var(--cor-texto);
+  background: #fbfaf7;
+  transition: border-color var(--transicao), box-shadow var(--transicao);
+}
+
+.campo input:focus,
+.campo select:focus,
+.campo textarea:focus {
+  outline: none;
+  border-color: var(--cor-coral);
+  box-shadow: 0 0 0 4px rgba(231, 111, 81, 0.15);
+}
+
+.campo textarea {
+  resize: vertical;
+}
+
+/* ---------- Rodapé ---------- */
+.rodape {
+  padding: 3.5rem 0 1.5rem;
+  background: var(--cor-oceano-escuro);
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.rodape__conteudo {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 2rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.rodape .logo {
+  margin-bottom: 0.4rem;
+}
+
+.rodape address {
+  font-style: normal;
+  text-align: right;
+}
+
+.rodape address a {
+  color: var(--cor-sol);
+}
+
+.rodape__creditos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding-top: 1.5rem;
+  font-size: 0.85rem;
+}
+
+/* ---------- Responsividade ---------- */
+@media (max-width: 900px) {
+  .menu li:not(:last-child) {
+    display: none; /* em telas menores, fica só o botão principal */
+  }
+
+  .destaque,
+  .contato__conteudo {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+
+  .destaque__imagem img {
+    aspect-ratio: 16 / 10;
+  }
+}
+
+@media (max-width: 560px) {
+  .secao {
+    padding: 4.5rem 0;
+  }
+
+  .hero {
+    min-height: auto;
+  }
+
+  .numeros {
+    gap: 1.5rem;
+  }
+
+  .formulario {
+    grid-template-columns: 1fr;
+    padding: 1.5rem;
+  }
+
+  .rodape address {
+    text-align: left;
+  }
+
+  .destaque__imagem::before {
+    display: none;
+  }
+}

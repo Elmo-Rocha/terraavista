@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Terra à Vista: descubra os destinos mais incríveis do Brasil, do Pelourinho aos Lençóis Maranhenses.">
+  <title>Terra à Vista | Turismo pelo Brasil</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== CABEÇALHO ===== -->
+  <header class="cabecalho">
+    <div class="container cabecalho__conteudo">
+      <a href="#inicio" class="logo" aria-label="Terra à Vista, página inicial">
+        <span class="logo__icone" aria-hidden="true">✦</span>
+        Terra à Vista
+      </a>
+
+      <nav class="menu" aria-label="Navegação principal">
+        <ul>
+          <li><a href="#destinos">Destinos</a></li>
+          <li><a href="#destaque">Destaque</a></li>
+          <li><a href="#experiencias">Experiências</a></li>
+          <li><a href="#dicas">Dicas</a></li>
+          <li><a href="#contato" class="botao botao--pequeno">Planejar viagem</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="inicio" aria-labelledby="hero-titulo">
+      <div class="container hero__conteudo">
+        <p class="sobretitulo">Turismo pelo Brasil</p>
+        <h1 id="hero-titulo">Um país inteiro <em>à vista</em>, esperando por você.</h1>
+        <p class="hero__texto">
+          Praias de água cristalina, dunas que parecem outro planeta, cidades históricas
+          e cachoeiras gigantes. Escolha seu próximo destino e deixe o resto com a gente.
+        </p>
+        <div class="hero__acoes">
+          <a href="#destinos" class="botao">Ver destinos</a>
+          <a href="#contato" class="botao botao--contorno">Fale conosco</a>
+        </div>
+
+        <ul class="numeros" aria-label="Terra à Vista em números">
+          <li><strong>6</strong> destinos selecionados</li>
+          <li><strong>5</strong> regiões do Brasil</li>
+          <li><strong>3</strong> Patrimônios da UNESCO</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== DESTINOS ===== -->
+    <section class="secao" id="destinos" aria-labelledby="destinos-titulo">
+      <div class="container">
+        <header class="secao__cabecalho">
+          <p class="sobretitulo">Destinos</p>
+          <h2 id="destinos-titulo">Lugares que ficam na memória</h2>
+          <p>Seis paisagens brasileiras escolhidas a dedo para quem quer viver o melhor do país.</p>
+        </header>
+
+        <div class="grade-destinos">
+
+          <article class="cartao">
+            <figure class="cartao__imagem">
+              <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Os_lencois.jpg?width=800"
+                   alt="Dunas brancas com lagoas azuis entre elas nos Lençóis Maranhenses" loading="lazy">
+              <span class="etiqueta">Maranhão</span>
+            </figure>
+            <div class="cartao__corpo">
+              <h3>Lençóis Maranhenses</h3>
+              <p>Dunas de areia branca que se estendem até o horizonte, salpicadas de lagoas azuis formadas pela chuva.</p>
+              <p class="cartao__info"><span>Melhor época:</span> junho a setembro</p>
+            </div>
+          </article>
+
+          <article class="cartao">
+            <figure class="cartao__imagem">
+              <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Fernando_de_Noronha_Conceicao_Beach.jpg?width=800"
+                   alt="Praia da Conceição em Fernando de Noronha, com o Morro do Pico ao fundo" loading="lazy">
+              <span class="etiqueta">Pernambuco</span>
+            </figure>
+            <div class="cartao__corpo">
+              <h3>Fernando de Noronha</h3>
+              <p>Arquipélago de mar turquesa, golfinhos e algumas das praias mais bonitas do mundo, como a Baía do Sancho.</p>
+              <p class="cartao__info"><span>Melhor época:</span> agosto a dezembro</p>
+            </div>
+          </article>
+
+          <article class="cartao">
+            <figure class="cartao__imagem">
+              <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Morr%C3%A3o%2C_no_Parque_Nacional_da_Chapada_Diamantina_-_Bahia_crop_2.jpg?width=800"
+                   alt="Morrão, formação rochosa no Parque Nacional da Chapada Diamantina" loading="lazy">
+              <span class="etiqueta">Bahia</span>
+            </figure>
+            <div class="cartao__corpo">
+              <h3>Chapada Diamantina</h3>
+              <p>Paraíso das trilhas: chapadões, grutas, poços de água azul e a Cachoeira da Fumaça, uma das mais altas do país.</p>
+              <p class="cartao__info"><span>Melhor época:</span> abril a outubro</p>
+            </div>
+          </article>
+
+          <article class="cartao">
+            <figure class="cartao__imagem">
+              <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Parque_Nacional_do_Igua%C3%A7%C3%BA_-_Igua%C3%A7u_National_Park_%2814116137781%29.jpg?width=800"
+                   alt="Quedas d'água das Cataratas do Iguaçu cercadas de mata verde" loading="lazy">
+              <span class="etiqueta">Paraná</span>
+            </figure>
+            <div class="cartao__corpo">
+              <h3>Foz do Iguaçu</h3>
+              <p>Mais de 270 quedas d'água em meio à Mata Atlântica. A Garganta do Diabo é um espetáculo à parte.</p>
+              <p class="cartao__info"><span>Melhor época:</span> o ano todo</p>
+            </div>
+          </article>
+
+          <article class="cartao">
+            <figure class="cartao__imagem">
+              <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Rio_de_Janeiro%2C_P%C3%A3o_de_A%C3%A7%C3%BAcar_from_Cristo_Redentor_%2815744316848%29.jpg?width=800"
+                   alt="Vista do Pão de Açúcar e da Baía de Guanabara a partir do Cristo Redentor" loading="lazy">
+              <span class="etiqueta">Rio de Janeiro</span>
+            </figure>
+            <div class="cartao__corpo">
+              <h3>Rio de Janeiro</h3>
+              <p>Pão de Açúcar, Cristo Redentor, Copacabana e Ipanema: a Cidade Maravilhosa faz jus ao apelido.</p>
+              <p class="cartao__info"><span>Melhor época:</span> maio a outubro</p>
+            </div>
+          </article>
+
+          <article class="cartao">
+            <figure class="cartao__imagem">
+              <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Centro_Hist%C3%B3rico_de_Salvador_Bahia_Largo_do_Pelourinho_2019-6501.jpg?width=800"
+                   alt="Casarões coloniais coloridos no Largo do Pelourinho, em Salvador" loading="lazy">
+              <span class="etiqueta">Bahia</span>
+            </figure>
+            <div class="cartao__corpo">
+              <h3>Salvador</h3>
+              <p>A primeira capital do Brasil, com casarões coloridos, igrejas barrocas, acarajé e muita música nas ruas.</p>
+              <p class="cartao__info"><span>Melhor época:</span> setembro a março</p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== DESTAQUE ===== -->
+    <section class="secao secao--destaque" id="destaque" aria-labelledby="destaque-titulo">
+      <div class="container destaque">
+        <figure class="destaque__imagem">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Centro_Hist%C3%B3rico_de_Salvador_Bahia_Largo_do_Pelourinho_2019-6501.jpg?width=1200"
+               alt="Ladeira do Pelourinho com casarões coloniais em tons pastel" loading="lazy">
+          <figcaption>Largo do Pelourinho, Centro Histórico de Salvador</figcaption>
+        </figure>
+
+        <article class="destaque__texto">
+          <p class="sobretitulo">Destino do mês</p>
+          <h2 id="destaque-titulo">Pelourinho, o coração de Salvador</h2>
+          <p>
+            Declarado <strong>Patrimônio Mundial pela UNESCO em 1985</strong>, o Centro Histórico
+            de Salvador reúne um dos maiores conjuntos de arquitetura colonial das Américas.
+            Ladeiras de pedra, sobrados coloridos e igrejas cobertas de ouro contam mais de
+            quatro séculos de história.
+          </p>
+          <ul class="lista-check">
+            <li>Igreja e Convento de São Francisco, joia do barroco brasileiro</li>
+            <li>Elevador Lacerda, com vista para a Baía de Todos-os-Santos</li>
+            <li>Ensaios de percussão nas noites de terça-feira</li>
+            <li>Culinária baiana: acarajé, moqueca e cocada</li>
+          </ul>
+          <a href="#contato" class="botao">Quero conhecer</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== EXPERIÊNCIAS ===== -->
+    <section class="secao" id="experiencias" aria-labelledby="experiencias-titulo">
+      <div class="container">
+        <header class="secao__cabecalho">
+          <p class="sobretitulo">Experiências</p>
+          <h2 id="experiencias-titulo">Viaje do seu jeito</h2>
+        </header>
+
+        <ul class="grade-experiencias">
+          <li class="experiencia">
+            <span class="experiencia__icone" aria-hidden="true">🏖️</span>
+            <h3>Sol e mar</h3>
+            <p>Praias paradisíacas, mergulho com snorkel e passeios de barco pelo litoral.</p>
+          </li>
+          <li class="experiencia">
+            <span class="experiencia__icone" aria-hidden="true">🥾</span>
+            <h3>Aventura</h3>
+            <p>Trilhas, rapel, cachoeiras e travessias para quem gosta de natureza.</p>
+          </li>
+          <li class="experiencia">
+            <span class="experiencia__icone" aria-hidden="true">🏛️</span>
+            <h3>Cultura</h3>
+            <p>Cidades históricas, museus, festas populares e patrimônio vivo.</p>
+          </li>
+          <li class="experiencia">
+            <span class="experiencia__icone" aria-hidden="true">🍲</span>
+            <h3>Gastronomia</h3>
+            <p>Sabores regionais, mercados locais e a cozinha de cada canto do Brasil.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== DICAS ===== -->
+    <section class="secao secao--clara" id="dicas" aria-labelledby="dicas-titulo">
+      <div class="container">
+        <header class="secao__cabecalho">
+          <p class="sobretitulo">Antes de partir</p>
+          <h2 id="dicas-titulo">Dicas para uma viagem tranquila</h2>
+        </header>
+
+        <ol class="dicas">
+          <li>
+            <h3>Planeje com antecedência</h3>
+            <p>Destinos como Noronha têm limite de visitantes e taxa de preservação. Reserve cedo.</p>
+          </li>
+          <li>
+            <h3>Respeite a natureza</h3>
+            <p>Leve seu lixo de volta, use protetor solar biodegradável e siga as trilhas sinalizadas.</p>
+          </li>
+          <li>
+            <h3>Contrate guias locais</h3>
+            <p>Na Chapada e nos Lençóis, guias credenciados garantem segurança e valorizam a comunidade.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== CONTATO ===== -->
+    <section class="secao contato" id="contato" aria-labelledby="contato-titulo">
+      <div class="container contato__conteudo">
+        <div class="contato__texto">
+          <p class="sobretitulo">Contato</p>
+          <h2 id="contato-titulo">Pronto para a próxima viagem?</h2>
+          <p>Conte para onde quer ir e montamos um roteiro sob medida para você.</p>
+        </div>
+
+        <form class="formulario" action="#" method="post">
+          <div class="campo">
+            <label for="nome">Nome</label>
+            <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+          </div>
+          <div class="campo">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" placeholder="voce@email.com" required>
+          </div>
+          <div class="campo">
+            <label for="destino">Destino de interesse</label>
+            <select id="destino" name="destino">
+              <option>Lençóis Maranhenses</option>
+              <option>Fernando de Noronha</option>
+              <option>Chapada Diamantina</option>
+              <option>Foz do Iguaçu</option>
+              <option>Rio de Janeiro</option>
+              <option>Salvador</option>
+            </select>
+          </div>
+          <div class="campo campo--inteiro">
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" name="mensagem" rows="4" placeholder="Datas, número de pessoas, estilo de viagem..."></textarea>
+          </div>
+          <button type="submit" class="botao campo--inteiro">Enviar mensagem</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== RODAPÉ ===== -->
+  <footer class="rodape">
+    <div class="container rodape__conteudo">
+      <div>
+        <p class="logo"><span class="logo__icone" aria-hidden="true">✦</span> Terra à Vista</p>
+        <p>Turismo pelo Brasil, do litoral ao sertão.</p>
+      </div>
+      <address>
+        Salvador, Bahia<br>
+        <a href="mailto:contato@terraavista.com.br">contato@terraavista.com.br</a>
+      </address>
+    </div>
+    <div class="container rodape__creditos">
+      <p>&copy; 2026 Terra à Vista. Projeto de estudo em HTML e CSS.</p>
+      <p>Fotos: Wikimedia Commons (licenças Creative Commons).</p>
+    </div>
+  </footer>
+
+</body>
+</html>
